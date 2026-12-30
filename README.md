@@ -321,27 +321,27 @@ Interested in combining software engineering, AI and real-world problem solving.
 
 ---
 
-## 💻 LeetCode – Problem Solving
-
 <div align="center">
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Practice_Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+# 🧩 LEETCODE CODING PROFILE
+
+<a href="https://leetcode.com/u/VijayR_Codes/">
+
+<img
+src="https://leetcode-stats.tashif.codes/VijayR_Codes/stats/svg"
+width="75%"
+alt="Vijay LeetCode Statistics"
+/>
+
 </a>
 
-<br/><br/>
+<br/>
 
-**Learning. Practicing. Improving.**
-
-- Data Structures and Algorithms
-- Logical Thinking
-- Problem-Solving Skills
-- Technical Interview Preparation
+### 💡 Consistency is the key to coding success!
 
 </div>
 
 ---
-
 ## 📊 GitHub Statistics
 
 <div align="center">
