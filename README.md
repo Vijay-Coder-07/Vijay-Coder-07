@@ -320,11 +320,10 @@ Interested in combining software engineering, AI and real-world problem solving.
 - ⚙️ Forward Deployed Engineering Concepts
 
 ---
+# #🧩 LEETCODE CODING PROFILE 
 
 <div align="center">
-
-# 🧩 LEETCODE CODING PROFILE
-
+ 
 <a href="https://leetcode.com/u/VijayR_Codes/">
 
 <img
@@ -342,10 +341,9 @@ alt="Vijay LeetCode Statistics"
 </div>
 
 ---
+# #📊 GITHUB STATISTICS
 
 <div align="center">
-
-# 📊 GITHUB STATISTICS
 
 <img
 src="https://streak-stats.demolab.com/?user=Vijay-Coder-07&theme=tokyonight&hide_border=true"
@@ -354,9 +352,10 @@ alt="Vijay GitHub Streak Statistics"
 />
 
 </div>
-<div align="center">
 
-# 💻 MOST USED PROGRAMMING LANGUAGES
+# #💻 MOST USED PROGRAMMING LANGUAGES
+
+<div align="center">
 
 <img
 src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=6"
@@ -382,10 +381,9 @@ alt="Vijay GitHub Trophies"
 
 </div>
 
+# 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
-
-# 🐍 CONTRIBUTION SNAKE
 
 <img
 src="https://raw.githubusercontent.com/Vijay-Coder-07/Vijay-Coder-07/output/github-contribution-grid-snake-dark.svg"
