@@ -372,7 +372,13 @@ Interested in combining software engineering, AI and real-world problem solving.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vijay-Coder-07&bg_color=0D1117&color=00F5D4&line=7B2FF7&point=FFFFFF&area=true&hide_border=true&custom_title=Vijay's%20Contribution%20Journey"/>
+# 🐍 CONTRIBUTION SNAKE
+
+<img
+src="https://raw.githubusercontent.com/Vijay-Coder-07/Vijay-Coder-07/output/github-contribution-grid-snake-dark.svg"
+width="100%"
+alt="Vijay GitHub Contribution Snake"
+/>
 
 </div>
 
