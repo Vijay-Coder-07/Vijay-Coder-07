@@ -352,7 +352,7 @@ Interested in combining software engineering, AI and real-world problem solving.
 
 </div>
 
-### 💻 Most Used Languages
+
 
 <div align="center">
 
@@ -369,15 +369,13 @@ alt="Vijay Most Used Languages"
 ### ⚡ Code. Learn. Build. Repeat.
 
 </div>
-### 🏆 GitHub Trophies
+
 
 <div align="center">
 
 # 🏆 GITHUB ACHIEVEMENTS & TROPHIES
 
 <div align="center">
-
-<h2>🏆 GITHUB ACHIEVEMENTS & TROPHIES</h2>
 
 <img
 src="https://gitshine.com/trophy?username=Vijay-Coder-07&theme=onestar"
@@ -386,7 +384,7 @@ alt="Vijay GitHub Trophies"
 />
 
 </div>
-### 📈 Contribution Graph
+
 
 <div align="center">
 
