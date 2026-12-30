@@ -342,9 +342,11 @@ alt="Vijay LeetCode Statistics"
 </div>
 
 ---
-## 📊 GitHub Statistics
+
 
 <div align="center">
+ 
+ ## 📊 GitHub Statistics
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vijay-Coder-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2FF7&text_color=FFFFFF"/>
 
