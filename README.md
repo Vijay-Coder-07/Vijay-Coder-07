@@ -359,7 +359,7 @@ Interested in combining software engineering, AI and real-world problem solving.
 # 💻 MOST USED PROGRAMMING LANGUAGES
 
 <img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=10"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=10"
 width="65%"
 alt="Vijay Most Used Languages"
 />
@@ -369,7 +369,6 @@ alt="Vijay Most Used Languages"
 ### ⚡ Code. Learn. Build. Repeat.
 
 </div>
-
 ### 🏆 GitHub Trophies
 
 <div align="center">
@@ -377,7 +376,7 @@ alt="Vijay Most Used Languages"
 # 🏆 GITHUB ACHIEVEMENTS & TROPHIES
 
 <img
-src="https://github-profile-trophy.vercel.app/?username=Vijay-Coder-07&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4"
+src="https://github-profile-trophy-liard-delta.vercel.app/?username=Vijay-Coder-07&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4"
 width="100%"
 alt="Vijay GitHub Trophies"
 />
