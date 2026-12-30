@@ -320,7 +320,7 @@ Interested in combining software engineering, AI and real-world problem solving.
 - ⚙️ Forward Deployed Engineering Concepts
 
 ---
-# #🧩 LEETCODE CODING PROFILE 
+ # 🧩 LEETCODE CODING PROFILE 
 
 <div align="center">
  
@@ -341,7 +341,7 @@ alt="Vijay LeetCode Statistics"
 </div>
 
 ---
-# #📊 GITHUB STATISTICS
+# 📊 GITHUB STATISTICS
 
 <div align="center">
 
@@ -353,7 +353,7 @@ alt="Vijay GitHub Streak Statistics"
 
 </div>
 
-# #💻 MOST USED PROGRAMMING LANGUAGES
+# 💻 MOST USED PROGRAMMING LANGUAGES
 
 <div align="center">
 
