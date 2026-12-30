@@ -345,7 +345,7 @@ alt="Vijay LeetCode Statistics"
 
 <div align="center">
 
-<h2>📊 GITHUB STATISTICS</h2>
+# 📊 GITHUB STATISTICS
 
 <img
 src="https://streak-stats.demolab.com/?user=Vijay-Coder-07&theme=tokyonight&hide_border=true"
@@ -356,7 +356,7 @@ alt="Vijay GitHub Streak Statistics"
 </div>
 <div align="center">
 
-<h2>💻 MOST USED PROGRAMMING LANGUAGES</h2>
+# 💻 MOST USED PROGRAMMING LANGUAGES
 
 <img
 src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=6"
