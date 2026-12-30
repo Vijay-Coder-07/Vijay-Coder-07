@@ -356,7 +356,17 @@ Interested in combining software engineering, AI and real-world problem solving.
 
 <div align="center">
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF"/>
+# 💻 MOST USED PROGRAMMING LANGUAGES
+
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=10"
+width="65%"
+alt="Vijay Most Used Languages"
+/>
+
+<br/>
+
+### ⚡ Code. Learn. Build. Repeat.
 
 </div>
 
