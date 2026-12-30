@@ -1,14 +1,13 @@
-```markdown
-<div align="center">
+ <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00BFA6,100:7B2FF7&height=220&section=header&text=VIJAY%20R&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20FULL%20STACK%20%7C%20FDE&descAlignY=58&descSize=20&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00BFA6,100:7B2FF7&height=230&section=header&text=VIJAY%20R&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER%20%7C%20FDE&descAlignY=58&descSize=17&animation=fadeIn"/>
 
-# 👋 Hey, I'm Vijay R
+# 👋 Hi, I'm Vijay R
 
 ### ⚡ AI-Powered Full Stack Engineer
-### 🚀 Aspiring Forward Deployed Engineer
+### 🚀 Aspiring Forward Deployed Engineer (FDE)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=700&color=00F5D4&center=true&vCenter=true&width=850&height=60&lines=Building+Intelligent+Applications+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Exploring+Agentic+AI+%26+LLMs+%F0%9F%A7%A0;Turning+Ideas+Into+Real+Products+%F0%9F%9A%80;Engineering+Solutions+For+Real+World+Problems+%E2%9C%A8"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00BFA6&center=true&vCenter=true&width=850&lines=AI-Powered+Full+Stack+Engineer;Building+Intelligent+Applications;Exploring+LLMs+%26+Agentic+AI;MERN+%26+Next.js+Developer;Turning+Ideas+Into+Real-World+Solutions"/>
 
 <br/>
 
@@ -16,7 +15,7 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:vijay1472007@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://vijay-r-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
@@ -24,277 +23,315 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Vijay-Coder-07&label=PROFILE+VIEWS&color=00BFA6&style=for-the-badge"/>
-
+<img src="https://komarev.com/ghpvc/?username=Vijay-Coder-07&label=PROFILE+VISITORS&color=00BFA6&style=for-the-badge"/>
 <img src="https://img.shields.io/github/followers/Vijay-Coder-07?label=Followers&style=for-the-badge&color=7B2FF7"/>
 
 </div>
 
 ---
 
-<h2 align="center">🌌 WHO AM I?</h2>
+## 👨‍💻 About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-### Hey there! I'm Vijay R 👨‍💻
+Hello! I'm **Vijay R**, a passionate Computer Science Engineering student interested in Full Stack Engineering, Artificial Intelligence and building intelligent software solutions.
 
-A passionate Computer Science Engineering student who loves building intelligent applications, developing modern web solutions and exploring the future of Artificial Intelligence.
+I enjoy developing modern web applications, integrating AI capabilities and transforming real-world problems into practical technology solutions.
 
-I believe in learning by building and solving real-world problems through technology.
-
-🎓 B.E. Computer Science and Engineering
-
-🏫 Sree Sakthi Engineering College
-
-📍 Coimbatore, Tamil Nadu, India
-
-🤖 AI-Powered Application Developer
-
-🌐 Full Stack Web Development Enthusiast
-
-⚡ Aspiring Forward Deployed Engineer
-
-🧠 Exploring LLMs, RAG and Agentic AI
-
-🔗 Interested in API Integration and Automation
-
-💡 Passionate about solving real-world problems
-
-🚀 Building projects that combine AI and software engineering.
+- 🎓 B.E. Computer Science and Engineering
+- 🏫 Sree Sakthi Engineering College
+- 📍 Coimbatore, Tamil Nadu, India
+- ⚡ Aspiring AI-Powered Full Stack Engineer
+- 🤖 Exploring LLMs and Agentic AI Systems
+- 🌐 Full Stack Web Development Enthusiast
+- 🔗 Interested in API Integrations and AI Automation
+- 🔍 Interested in Search Engine Optimization
+- 🧠 Practicing Data Structures and Algorithms
+- 🚀 Focused on building practical projects
 
 <br clear="right"/>
 
-### 🎯 My Mission
+**🎯 My Career Goal**
 
-To become an AI-Powered Full Stack Engineer and Forward Deployed Engineer by designing, developing, integrating and deploying intelligent solutions that create meaningful real-world impact.
+To become an AI-Powered Full Stack Engineer and grow towards Forward Deployed Engineering by building, integrating and deploying intelligent solutions that solve real-world business problems.
 
 ---
 
-<h2 align="center">⚡ MY TECH ARSENAL</h2>
+## 🛠️ Technical Skills
 
-<div align="center">
+### 🌐 Frontend Development
 
-### 🌐 Frontend Engineering
-
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark"/>
+</p>
 
-### ⚙️ Backend Engineering
+- HTML5 & CSS3
+- JavaScript
+- React.js
+- Next.js
+- Bootstrap
+- Tailwind CSS
+- Responsive Web Design
 
+### ⚙️ Backend Development
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,django&theme=dark"/>
+</p>
 
-### 🗄️ Database & Storage
+- Node.js
+- Express.js
+- Python
+- Django
+- REST API Development
+- Backend Development
+- API Integration
 
+### 🗄️ Database Technologies
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark"/>
+</p>
 
-### 🤖 Artificial Intelligence
+- MongoDB
+- MySQL
+- Firebase
+- Database Management
+- CRUD Operations
 
+### 🤖 AI & Intelligent Application Development
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+</p>
 
-<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM%20Integration-00BFA6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Integration-00BFA6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-00A8E8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-00A8E8?style=for-the-badge"/>
+
+- Generative AI Fundamentals
+- LLM API Integration
+- Prompt Engineering
+- Retrieval-Augmented Generation
+- AI-Powered Application Development
+- AI Agents and Agentic Workflows
+- AI Automation
 
 ### ☁️ Cloud & Deployment
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,netlify&theme=dark"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,netlify,vercel,docker,aws&theme=dark"/>
+</p>
+
+- Git & GitHub
+- Netlify
+- Vercel
+- Docker Fundamentals
+- AWS Fundamentals
+- Application Deployment
+- Version Control
+
+### 🔍 SEO & CMS Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=wordpress&theme=dark"/>
+</p>
+
+- Search Engine Optimization
+- On-Page SEO
+- Technical SEO Fundamentals
+- WordPress
+- Elementor
+- Website Optimization
 
 ### 💻 Programming Languages
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark"/>
-
-### 🎨 Design & Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,figma,photoshop,postman,wordpress&theme=dark"/>
-
-</div>
+</p>
 
 ---
 
-<h2 align="center">🧠 FORWARD DEPLOYED ENGINEERING</h2>
+## 🧠 Forward Deployed Engineering
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AI%20Engineering-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Software%20Integration-00BFA6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Problem%20Solving-FF6F61?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Engineering-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Software_Integration-00BFA6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Problem_Solving-FF6F61?style=for-the-badge"/>
 
 </div>
 
-My interest lies at the intersection of software engineering, artificial intelligence and real-world business problem solving.
+Interested in combining software engineering, AI and real-world problem solving.
 
-**Areas I'm Exploring:**
+**Technologies & Concepts I'm Exploring**
 
-- 🤖 LLM Applications and AI Agents
-- 📚 Retrieval-Augmented Generation
-- 🔗 Third-Party API Integrations
-- 🏗️ System Design and Architecture
-- 🐳 Docker and Containerization
-- ☁️ Cloud Infrastructure
-- 🔐 Authentication and Application Security
-- 📊 Monitoring and Production Workflows
+- 🔗 API Integration & Third-Party Services
+- 🤖 LLM Applications & AI Agents
+- 📚 RAG & Vector Databases
+- 🏗️ System Design & Application Architecture
+- 🐳 Docker & Containerization
+- ☁️ Cloud Infrastructure & Deployment
+- 🔐 Authentication & Application Security
+- 📊 Monitoring & Production Workflows
 - 🤝 Understanding Customer Requirements
-- ⚙️ Custom Software Solution Development
+- ⚙️ Building Customized Software Solutions
 
 <div align="center">
 
-```text
-       UNDERSTAND THE PROBLEM
-                 |
-                 ▼
-          DESIGN SOLUTION
-                 |
-                 ▼
-           BUILD APPLICATION
-                 |
-                 ▼
-          INTEGRATE AI & APIs
-                 |
-                 ▼
-             DEPLOY
-                 |
-                 ▼
-         MONITOR & IMPROVE
-                 |
-                 ▼
-          REAL-WORLD IMPACT
-```
+<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090979,100:00BFA6&height=3&section=header"/>
+
+### My Engineering Approach
+
+**Understand the Problem → Design → Build → Integrate → Deploy → Improve**
 
 </div>
 
 ---
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+## 🔧 IDE & Tools I Use
 
-### 01. 🎓 EduBridge AI
-**AI-Powered Smart College Companion**
+<div align="center">
 
-<img src="https://img.shields.io/badge/Category-AI%20Application-8A2BE2?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,figma,photoshop,postman,git,github,vercel,netlify&theme=dark"/>
 
-**Tech Stack:** React.js | Node.js | Flutter | AI Integration
+</div>
+
+- Visual Studio Code
+- PyCharm
+- Figma
+- Adobe Photoshop
+- Adobe XD
+- Postman
+- Git & GitHub
+- Netlify
+- Vercel
+
+---
+
+## 🚀 Featured Projects
+
+### 01. 🎓 EduBridge AI – AI-Powered Smart College Companion
+
+<img align="right" width="120" src="https://img.shields.io/badge/AI-APPLICATION-8A2BE2?style=for-the-badge"/>
+
+**Technologies:** React.js, Node.js, Flutter, AI Integration
 
 - Smart college companion concept.
 - Unified student support experience.
-- AI-powered student assistance.
 - Designed to simplify access to college services.
+- Focuses on AI-powered student assistance.
 
-### 02. 🏢 Stay Track
-**Pro Hostel Management System**
+<br clear="right"/>
 
-<img src="https://img.shields.io/badge/Category-Full%20Stack-00BFA6?style=flat-square"/>
+### 02. 🏢 Stay Track – Pro Hostel Management System
 
-**Tech Stack:** Web Development | Application Development
+**Technologies:** Web Development, Application Development
 
 - Smart hostel management solution.
 - Student and hostel management features.
 - SOS emergency assistance concept.
-- Improved hostel administration and communication.
+- Designed to improve hostel administration and communication.
 
 ### 03. 🌐 Personal Developer Portfolio
-**Professional Developer Portfolio**
 
-<img src="https://img.shields.io/badge/Category-Web%20Development-FF6F61?style=flat-square"/>
+**Technologies:** HTML, CSS, JavaScript
 
-**Tech Stack:** HTML | CSS | JavaScript
-
-- Professional developer portfolio.
-- Technical skills and project showcase.
-- Internship and certification highlights.
-- Responsive developer-focused interface.
+- Personal developer portfolio.
+- Showcases technical skills and projects.
+- Highlights internship experience and certifications.
+- Professional developer-focused interface.
 
 ### 04. 💼 Business Website Development
-**Website Development and SEO**
 
-<img src="https://img.shields.io/badge/Category-Web%20Engineering-7B2FF7?style=flat-square"/>
-
-**Tech Stack:** WordPress | Elementor | HTML | CSS | SEO
+**Technologies:** WordPress, Elementor, HTML, CSS, SEO
 
 - Responsive business website development.
 - WordPress customization.
 - Website design and optimization.
 - SEO implementation fundamentals.
+- Focus on improving business online presence.
 
 ---
 
-<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
+## 💼 Professional Experience
 
 ### 🌐 Web Design & SEO Intern
+
 **Thooya Vortex Pvt. Ltd. | June 2026**
 
-- Website design and development.
-- WordPress and Elementor customization.
-- SEO techniques and website optimization.
-- Practical website development experience.
+- Worked on website design and development.
+- Developed and customized web pages.
+- Worked with WordPress and Elementor.
+- Explored SEO techniques and website optimization.
+- Gained practical experience in website development.
 
 ### 💻 Web Developer Intern
+
 **Cognifyz Technologies | July – August 2025**
 
-- Web development tasks.
-- Frontend development practice.
-- Programming and development workflows.
+- Worked on web development tasks.
+- Practiced frontend development.
+- Improved practical programming skills.
+- Gained exposure to web development workflows.
 
 ### 🌐 Frontend Developer Intern
+
 **CODTECH IT Solutions | September – October 2024**
 
-- HTML, CSS and JavaScript.
-- Responsive website development.
-- Frontend development practice.
+- Worked with HTML, CSS and JavaScript.
+- Practiced responsive website development.
+- Improved frontend development skills.
+- Gained practical development experience.
 
 ---
 
-<h2 align="center">🏆 CERTIFICATIONS</h2>
+## 🏆 Certifications
 
 <div align="center">
 
-| Certification | Platform |
-|:---|:---|
-| 🎓 Full Stack Developer | Infosys Springboard |
+<img src="https://img.shields.io/badge/Full_Stack_Developer-Infosys_Springboard-0078D4?style=for-the-badge&logo=infosys&logoColor=white"/>
 
 </div>
 
 ---
 
-<h2 align="center">📚 CURRENTLY LEARNING</h2>
+## 📚 Currently Learning
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/React%20%26%20Next.js-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/MERN%20Stack-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic%20AI-00BFA6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/System%20Design-7B2FF7?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,docker,aws&theme=dark"/>
 
 </div>
 
-- Advanced React.js and Next.js
-- TypeScript
-- Python Backend Development
-- Data Structures and Algorithms
-- Large Language Models
-- Retrieval-Augmented Generation
-- Agentic AI and AI Agents
-- API Integration and Automation
-- Docker and Cloud Deployment
-- System Design Fundamentals
-- Forward Deployed Engineering
+- ⚛️ Advanced React.js & Next.js
+- 🔷 TypeScript
+- 🟢 MERN Stack Development
+- 🐍 Python Backend Development
+- 🧠 Data Structures and Algorithms
+- 🤖 Large Language Models
+- 📚 Retrieval-Augmented Generation
+- 🦾 Agentic AI & AI Agents
+- 🔗 API Integration & Automation
+- 🐳 Docker & Cloud Deployment
+- 🏗️ System Design Fundamentals
+- ⚙️ Forward Deployed Engineering Concepts
 
 ---
 
-<h2 align="center">💻 LEETCODE & PROBLEM SOLVING</h2>
+## 💻 LeetCode – Problem Solving
 
 <div align="center">
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Practice%20Daily-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-Practice_Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-Focused on improving:
+**Learning. Practicing. Improving.**
 
 - Data Structures and Algorithms
 - Logical Thinking
@@ -305,17 +342,17 @@ Focused on improving:
 
 ---
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vijay-Coder-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2FF7&text_color=FFFFFF&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vijay-Coder-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2FF7&text_color=FFFFFF"/>
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Vijay-Coder-07&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7B2FF7&currStreakLabel=00F5D4"/>
 
 </div>
 
-<h3 align="center">💻 Most Used Languages</h3>
+### 💻 Most Used Languages
 
 <div align="center">
 
@@ -323,7 +360,7 @@ Focused on improving:
 
 </div>
 
-<h3 align="center">🏆 GitHub Trophies</h3>
+### 🏆 GitHub Trophies
 
 <div align="center">
 
@@ -331,7 +368,7 @@ Focused on improving:
 
 </div>
 
-<h3 align="center">📈 Contribution Activity</h3>
+### 📈 Contribution Graph
 
 <div align="center">
 
@@ -341,34 +378,52 @@ Focused on improving:
 
 ---
 
-<h2 align="center">🖥️ MY WORKSPACE</h2>
+## 🖥️ My Workspace
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GPU-NVIDIA%20GTX%201650-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/GPU-NVIDIA_GTX_1650-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/CPU-AMD%20Ryzen%205%204600H-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/OS-Development%20Environment-181717?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/CPU-AMD_Ryzen_5_4600H-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
 
 </div>
 
 ---
 
-<h2 align="center">🌐 LET'S CONNECT</h2>
+## 🌐 My Portfolio
+
+<div align="center">
+
+### 💻 Explore My Work
+
+<a href="https://vijay-r-portfolio.vercel.app/">
+
+<img width="280" src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+
+</a>
+
+<br/><br/>
+
+Discover my projects, technical skills and development journey.
+
+</div>
+
+---
+
+## 📬 Connect With Me
 
 <div align="center">
 
 <a href="mailto:vijay1472007@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Vijay-Coder-07">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://vijay-r-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -381,11 +436,11 @@ Focused on improving:
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00BFA6,100:090979&height=150&section=footer&text=BUILDING%20THE%20FUTURE&fontSize=28&fontColor=ffffff&fontAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00BFA6,100:090979&height=160&section=footer&text=BUILDING%20THE%20FUTURE&fontSize=30&fontColor=ffffff&fontAlignY=65&animation=fadeIn"/>
 
 ### 💡 My Philosophy
 
-*"Understand the problem. Engineer the solution. Build for impact."*
+*"Understand the problem. Engineer the solution. Build for impact."* 🚀
 
 **BUILDING | LEARNING | INTEGRATING | INNOVATING**
 
@@ -394,4 +449,3 @@ Focused on improving:
 Made with ❤️ by **Vijay R**
 
 </div>
-```
