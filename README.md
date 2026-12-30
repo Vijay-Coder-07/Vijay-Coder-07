@@ -348,13 +348,12 @@ alt="Vijay LeetCode Statistics"
 <h2>📊 GITHUB STATISTICS</h2>
 
 <img
-src="YOUR_EXISTING_WORKING_STATISTICS_IMAGE_URL"
+src="https://streak-stats.demolab.com/?user=Vijay-Coder-07&theme=tokyonight&hide_border=true"
 width="75%"
-alt="Vijay GitHub Statistics"
+alt="Vijay GitHub Streak Statistics"
 />
 
 </div>
-
 <div align="center">
 
 <h2>💻 MOST USED PROGRAMMING LANGUAGES</h2>
