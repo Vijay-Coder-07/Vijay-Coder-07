@@ -375,14 +375,17 @@ alt="Vijay Most Used Languages"
 
 # 🏆 GITHUB ACHIEVEMENTS & TROPHIES
 
+<div align="center">
+
+<h2>🏆 GITHUB ACHIEVEMENTS & TROPHIES</h2>
+
 <img
-src="https://github-profile-trophy-liard-delta.vercel.app/?username=Vijay-Coder-07&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4"
+src="https://github-profile-trophy-fork-two.vercel.app/?username=Vijay-Coder-07&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4"
 width="100%"
 alt="Vijay GitHub Trophies"
 />
 
 </div>
-
 ### 📈 Contribution Graph
 
 <div align="center">
