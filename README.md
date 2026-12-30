@@ -343,37 +343,33 @@ alt="Vijay LeetCode Statistics"
 
 ---
 
-
 <div align="center">
- 
- ## 📊 GitHub Statistics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vijay-Coder-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7B2FF7&text_color=FFFFFF"/>
+<h2>📊 GITHUB STATISTICS</h2>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Vijay-Coder-07&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7B2FF7&currStreakLabel=00F5D4"/>
+<img
+src="YOUR_EXISTING_WORKING_STATISTICS_IMAGE_URL"
+width="75%"
+alt="Vijay GitHub Statistics"
+/>
 
 </div>
 
-
-
 <div align="center">
 
-# 💻 MOST USED PROGRAMMING LANGUAGES
+<h2>💻 MOST USED PROGRAMMING LANGUAGES</h2>
 
 <img
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=10"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vijay-Coder-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF&langs_count=6"
 width="65%"
 alt="Vijay Most Used Languages"
 />
 
 <br/>
 
-### ⚡ Code. Learn. Build. Repeat.
+<h3>⚡ Code. Learn. Build. Repeat.</h3>
 
 </div>
-
-
-<div align="center">
 
 # 🏆 GITHUB ACHIEVEMENTS & TROPHIES
 
