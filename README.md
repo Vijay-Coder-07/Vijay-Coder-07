@@ -364,7 +364,13 @@ Interested in combining software engineering, AI and real-world problem solving.
 
 <div align="center">
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Vijay-Coder-07&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"/>
+# 🏆 GITHUB ACHIEVEMENTS & TROPHIES
+
+<img
+src="https://github-profile-trophy.vercel.app/?username=Vijay-Coder-07&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4"
+width="100%"
+alt="Vijay GitHub Trophies"
+/>
 
 </div>
 
